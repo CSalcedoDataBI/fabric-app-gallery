@@ -46,6 +46,8 @@ There is a separate, more advanced template set used for client and product work
 
 Issues and pull requests are welcome — a template that does not work on your tenant is a bug worth reporting, and the fix helps everyone who copies it next.
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/fabric-app-gallery/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE) — Cristobal Salcedo. Use these templates in commercial work without asking.
